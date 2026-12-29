@@ -1,0 +1,14 @@
+Riya Verma
+riya_verma99@example.org
+Bengaluru, India
+
+PROFESSIONAL EXPERIENCE
+Backend Engineer, BrightSoft
+January 2021 to July 2023
+Developed backend services and database queries.
+
+EDUCATION
+B.E. Information Technology (2016 - 2020)
+
+SKILLS
+Java | Spring Boot | MySQL

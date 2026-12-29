@@ -1,0 +1,16 @@
+Ananya Gupta
+ananya.g@mail.example.com
+
+OBJECTIVE
+Looking for data science roles.
+
+WORK EXPERIENCE
+ML Trainee | DataBridge
+03/2021 - 09/2022
+Built classification models and cleaned tabular datasets.
+
+EDUCATION
+B.Tech CSE, 08/2017 - 05/2021
+
+SKILLS
+Python, Machine Learning, Pandas, NumPy

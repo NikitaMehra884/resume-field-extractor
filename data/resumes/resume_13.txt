@@ -1,0 +1,10 @@
+Arjun Patel
+arjun.patel@example.net
+
+CAREER SUMMARY
+Cloud Engineer - SkyInfra
+Jan 2020 - Jan 2023
+Managed containers and cloud deployments.
+
+SKILLS
+Python, AWS, Docker, Kubernetes

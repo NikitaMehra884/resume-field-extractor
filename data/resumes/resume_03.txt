@@ -1,0 +1,15 @@
+KABIR SINGH
+Contact: kabir.singh+dev@example.net
+
+EXPERIENCE
+Frontend Intern - WebNest
+Jun 2020 - Jun 2021
+
+Frontend Developer - PixelCraft
+Sep 2021 - Sep 2023
+
+SKILLS
+- JavaScript
+- React
+- HTML
+- CSS

@@ -1,0 +1,8 @@
+Nisha Roy
+nisha.roy@example.com
+
+EXPERIENCE
+Junior ML Engineer - InsightAI
+Jan 2022 - Jul 2024
+- Built text classification pipelines using python and NLP.
+- Trained neural networks with tensorflow and scikit-learn.

@@ -1,223 +1,142 @@
 [
     {
-        "file": "resume_01.pdf",
+        "file": "resume_01.txt",
         "name": "Aarav Sharma",
-        "email": "aarav01@example.com",
+        "email": "aarav.sharma@example.com",
         "total_years_experience": 1.92,
-        "skills": [
-            "Python",
-            "SQL",
-            "Git"
-        ]
+        "skills": ["Python", "SQL", "Git"]
     },
     {
-        "file": "resume_02.pdf",
+        "file": "resume_02.txt",
         "name": "Riya Verma",
-        "email": "riya02@example.com",
-        "total_years_experience": 2.92,
-        "skills": [
-            "Java",
-            "Spring Boot",
-            "MySQL"
-        ]
+        "email": "riya_verma99@example.org",
+        "total_years_experience": 2.5,
+        "skills": ["Java", "Spring Boot", "MySQL"]
     },
     {
-        "file": "resume_03.pdf",
+        "file": "resume_03.txt",
         "name": "Kabir Singh",
-        "email": "kabir03@example.com",
-        "total_years_experience": 2.0,
-        "skills": [
-            "JavaScript",
-            "React",
-            "HTML",
-            "CSS"
-        ]
+        "email": "kabir.singh+dev@example.net",
+        "total_years_experience": 3.0,
+        "skills": ["JavaScript", "React", "HTML", "CSS"]
     },
     {
-        "file": "resume_04.pdf",
+        "file": "resume_04.txt",
         "name": "Ananya Gupta",
-        "email": "ananya04@example.com",
-        "total_years_experience": 1.75,
-        "skills": [
-            "Python",
-            "Machine Learning",
-            "Pandas"
-        ]
+        "email": "ananya.g@mail.example.com",
+        "total_years_experience": 1.5,
+        "skills": ["Python", "Machine Learning", "Pandas", "NumPy"]
     },
     {
-        "file": "resume_05.pdf",
+        "file": "resume_05.txt",
         "name": "Ishaan Joshi",
         "email": "ishaan05@example.com",
         "total_years_experience": 3.92,
-        "skills": [
-            "C++",
-            "Linux",
-            "Git"
-        ]
+        "skills": ["C++", "Linux", "Git"]
     },
     {
-        "file": "resume_06.pdf",
+        "file": "resume_06.txt",
         "name": "Meera Kapoor",
-        "email": "meera06@example.com",
-        "total_years_experience": 2.42,
-        "skills": [
-            "Java",
-            "SQL",
-            "Docker"
-        ]
-    },
-    {
-        "file": "resume_07.pdf",
-        "name": "Dev Malhotra",
-        "email": "dev07@example.com",
+        "email": "meera.kapoor@example.com",
         "total_years_experience": 3.0,
-        "skills": [
-            "Python",
-            "FastAPI",
-            "PostgreSQL"
-        ]
+        "skills": ["Java", "SQL", "Docker"]
     },
     {
-        "file": "resume_08.pdf",
+        "file": "resume_07.txt",
+        "name": "Dev Malhotra",
+        "email": null,
+        "total_years_experience": 2.0,
+        "skills": ["Python", "FastAPI", "PostgreSQL"]
+    },
+    {
+        "file": "resume_08.txt",
         "name": "Sana Khan",
-        "email": "sana08@example.com",
-        "total_years_experience": 1.67,
-        "skills": [
-            "JavaScript",
-            "Node.js",
-            "MongoDB"
-        ]
+        "email": "sana.khan@example.in",
+        "total_years_experience": 0.0,
+        "skills": ["JavaScript", "Node.js", "MongoDB"]
     },
     {
-        "file": "resume_09.pdf",
+        "file": "resume_09.txt",
         "name": "Aditya Rao",
-        "email": "aditya09@example.com",
-        "total_years_experience": 3.92,
-        "skills": [
-            "C",
-            "C++",
-            "Linux"
-        ]
+        "email": "aditya_rao@example.com",
+        "total_years_experience": 3.0,
+        "skills": ["C", "C++", "C#", "Linux"]
     },
     {
-        "file": "resume_10.pdf",
+        "file": "resume_10.txt",
         "name": "Tanya Das",
-        "email": "tanya10@example.com",
-        "total_years_experience": 2.42,
-        "skills": [
-            "Python",
-            "Django",
-            "MySQL"
-        ]
-    },
-    {
-        "file": "resume_11.pdf",
-        "name": "Rehan Ali",
-        "email": "rehan11@example.com",
-        "total_years_experience": 3.58,
-        "skills": [
-            "React",
-            "JavaScript",
-            "GitHub"
-        ]
-    },
-    {
-        "file": "resume_12.pdf",
-        "name": "Pooja Nair",
-        "email": "pooja12@example.com",
-        "total_years_experience": 1.92,
-        "skills": [
-            "SQL",
-            "Excel",
-            "Data Analysis"
-        ]
-    },
-    {
-        "file": "resume_13.pdf",
-        "name": "Arjun Patel",
-        "email": "arjun13@example.com",
-        "total_years_experience": 3.92,
-        "skills": [
-            "Python",
-            "AWS",
-            "Docker"
-        ]
-    },
-    {
-        "file": "resume_14.pdf",
-        "name": "Simran Kaur",
-        "email": "simran14@example.com",
+        "email": "tanya.das@example.com",
         "total_years_experience": 2.5,
-        "skills": [
-            "HTML",
-            "CSS",
-            "Angular"
-        ]
+        "skills": ["Python", "Django", "MySQL"]
     },
     {
-        "file": "resume_15.pdf",
+        "file": "resume_11.txt",
+        "name": "Rehan Ali",
+        "email": "rehan.ali@example.org",
+        "total_years_experience": 1.92,
+        "skills": ["React", "JavaScript", "GitHub"]
+    },
+    {
+        "file": "resume_12.txt",
+        "name": "Pooja R Nair",
+        "email": "pooja.nair@example.com",
+        "total_years_experience": 1.5,
+        "skills": ["SQL", "Excel", "Data Analysis", "Power BI"]
+    },
+    {
+        "file": "resume_13.txt",
+        "name": "Arjun Patel",
+        "email": "arjun.patel@example.net",
+        "total_years_experience": 3.0,
+        "skills": ["Python", "AWS", "Docker", "Kubernetes"]
+    },
+    {
+        "file": "resume_14.txt",
+        "name": "Simran Kaur",
+        "email": "simran.kaur@example.com",
+        "total_years_experience": 2.5,
+        "skills": ["HTML", "CSS", "Angular", "TypeScript"]
+    },
+    {
+        "file": "resume_15.txt",
         "name": "Yash Thakur",
-        "email": "yash15@example.com",
-        "total_years_experience": 2.92,
-        "skills": [
-            "Java",
-            "Git",
-            "REST API"
-        ]
+        "email": "yash.thakur@example.com",
+        "total_years_experience": 3.0,
+        "skills": []
     },
     {
-        "file": "resume_16.pdf",
+        "file": "resume_16.txt",
         "name": "Nisha Roy",
-        "email": "nisha16@example.com",
-        "total_years_experience": 1.92,
-        "skills": [
-            "Python",
-            "TensorFlow",
-            "NLP"
-        ]
+        "email": "nisha.roy@example.com",
+        "total_years_experience": 2.5,
+        "skills": ["Python", "TensorFlow", "NLP", "Scikit-learn"]
     },
     {
-        "file": "resume_17.pdf",
+        "file": "resume_17.txt",
         "name": "Rohan Mehta",
-        "email": "rohan17@example.com",
-        "total_years_experience": 5.92,
-        "skills": [
-            "C++",
-            "SQL",
-            "PostgreSQL"
-        ]
+        "email": "rohan.m@example.com",
+        "total_years_experience": 5.0,
+        "skills": ["C++", "SQL", "PostgreSQL", "REST API"]
     },
     {
-        "file": "resume_18.pdf",
+        "file": "resume_18.txt",
         "name": "Ira Sethi",
-        "email": "ira18@example.com",
-        "total_years_experience": 2.83,
-        "skills": [
-            "JavaScript",
-            "Express",
-            "MongoDB"
-        ]
+        "email": "ira.sethi@example.org",
+        "total_years_experience": 3.0,
+        "skills": ["JavaScript", "Express", "MongoDB", "Node.js"]
     },
     {
-        "file": "resume_19.pdf",
+        "file": "resume_19.txt",
         "name": "Manav Bhat",
-        "email": "manav19@example.com",
-        "total_years_experience": 3.92,
-        "skills": [
-            "Python",
-            "Flask",
-            "Git"
-        ]
+        "email": "manav.bhat@example.com",
+        "total_years_experience": 2.5,
+        "skills": ["Python", "Flask", "Git", "Linux"]
     },
     {
-        "file": "resume_20.pdf",
+        "file": "resume_20.txt",
         "name": "Diya Bose",
-        "email": "diya20@example.com",
-        "total_years_experience": 1.92,
-        "skills": [
-            "Java",
-            "SQL",
-            "AWS"
-        ]
+        "email": "diya.bose@example.com",
+        "total_years_experience": 2.0,
+        "skills": ["Java", "SQL", "AWS", "Azure"]
     }
 ]

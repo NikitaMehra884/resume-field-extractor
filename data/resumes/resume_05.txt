@@ -1,0 +1,10 @@
+Ishaan Joshi
+ishaan05@example.com
+
+WORK HISTORY
+Systems Developer, CoreByte
+Jan 2021 – Dec 2024
+Worked on performance tuning and Linux tooling.
+
+SKILLS
+C++, Linux, Git

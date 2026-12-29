@@ -1,0 +1,11 @@
+CURRICULUM VITAE
+Senior Backend Engineer
+Rohan Mehta
+Email: rohan.m@example.com
+
+WORK EXPERIENCE
+Backend Developer - ScaleOps
+Jan 2019 - Jan 2024
+
+SKILLS
+C++, SQL, PostgreSQL, REST API

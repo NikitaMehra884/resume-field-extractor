@@ -1,0 +1,15 @@
+Sana Khan
+Email: sana.khan@example.in
+
+SUMMARY
+Final year computer science student seeking first full-time role.
+
+EDUCATION
+B.Tech Computer Science
+2020 - 2024
+
+PROJECTS
+Student Portal using JavaScript, Node.js, and MongoDB.
+
+SKILLS
+JavaScript, Node.js, MongoDB

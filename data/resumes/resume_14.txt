@@ -1,0 +1,13 @@
+Simran Kaur
+simran.kaur@example.com
+
+EDUCATION
+B.Tech IT
+2017 - 2021
+
+EXPERIENCE
+Frontend Engineer - NovaUI
+Jun 2021 - Dec 2023
+
+SKILLS
+HTML, CSS, Angular, TypeScript

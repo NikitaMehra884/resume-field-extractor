@@ -1,0 +1,10 @@
+Dev Malhotra
+Bengaluru, India
+
+WORK EXPERIENCE
+Python Developer - FinSpark
+Feb 2022 - Feb 2024
+Designed REST endpoints and database schemas.
+
+SKILLS
+Python, FastAPI, PostgreSQL

@@ -1,0 +1,10 @@
+Aditya Rao
+aditya_rao@example.com
+
+EXPERIENCE
+Embedded Software Engineer
+2019 - 2022
+
+SKILLS
+Languages: C, C++, C#
+OS: Linux

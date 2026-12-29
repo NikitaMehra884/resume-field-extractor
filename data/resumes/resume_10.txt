@@ -1,0 +1,10 @@
+Tanya Das
+Email: tanya.das@example.com
+
+WORK EXPERIENCE
+Web Developer - QuickCart
+2021-03 - 2023-09
+Built ecommerce backend features.
+
+SKILLS
+Python, Django, MySQL

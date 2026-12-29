@@ -1,0 +1,11 @@
+Email: pooja.nair@example.com
+Phone: 9876543210
+Pooja R Nair
+
+WORK EXPERIENCE
+Data Analyst, MetricFlow
+Jul 2022 - Jan 2024
+Created dashboards and weekly KPI reports.
+
+SKILLS
+SQL, Excel, Data Analysis, Power BI

@@ -1,0 +1,9 @@
+diya bose
+email: diya.bose@example.com
+
+EMPLOYMENT HISTORY
+Cloud Support Engineer - NetPulse
+01-2022 to 01-2024
+
+SKILLS
+Java, SQL, AWS, Azure

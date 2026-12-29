@@ -1,0 +1,8 @@
+Manav Bhat | manav.bhat@example.com | New Delhi
+
+WORK EXPERIENCE
+Software Developer - EasyDocs
+Mar 2021 - Sep 2023
+
+SKILLS
+Python, Flask, Git, Linux

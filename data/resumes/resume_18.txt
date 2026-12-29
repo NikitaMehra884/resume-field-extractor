@@ -1,0 +1,14 @@
+Ira Sethi
+ira.sethi@example.org
+
+WORK EXPERIENCE
+Software Engineer Trainee - CodeHive
+May 2020 - Nov 2021
+- Built APIs and unit tests.
+
+Backend Developer - CodeHive
+Jan 2022 - Jul 2023
+- Maintained backend services and databases.
+
+SKILLS
+JavaScript, Express, MongoDB, Node.js

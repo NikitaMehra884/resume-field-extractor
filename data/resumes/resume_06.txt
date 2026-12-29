@@ -1,0 +1,10 @@
+RESUME
+Name: Meera Kapoor
+Email: meera.kapoor@example.com
+
+WORK EXPERIENCE
+Software Engineer, CloudGrid
+2020 - 2023
+
+SKILLS
+Java, SQL, Docker

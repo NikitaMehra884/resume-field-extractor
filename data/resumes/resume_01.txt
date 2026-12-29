@@ -1,0 +1,14 @@
+Aarav Sharma
+Email: aarav.sharma@example.com
+Phone: +91-90000-00001
+
+WORK EXPERIENCE
+Software Developer - Acme Tech
+Jan 2022 - Dec 2023
+Built internal automation scripts and reporting tools.
+
+EDUCATION
+B.Tech Computer Science, 2018 - 2022
+
+SKILLS
+Python, SQL, Git
