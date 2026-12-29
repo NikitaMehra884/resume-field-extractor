@@ -1,13 +1,30 @@
-
-from pdf_reader import read_pdf
-from extractor import extract_resume
 import json
+import sys
+from pathlib import Path
 
-pdf_path = "resume.pdf"
+from extractor import extract_resume
 
-resume_text = read_pdf(pdf_path)
 
-result = extract_resume(resume_text)
+def main():
+    if len(sys.argv) < 2:
+        print("Usage: python main.py <resume.txt>")
+        return
 
-print("\nExtracted Resume Data:")
-print(json.dumps(result, indent=4))
+    file_path = Path(sys.argv[1])
+
+    if not file_path.exists():
+        print(f"Error: file not found: {file_path}")
+        return
+
+    try:
+        resume_text = file_path.read_text(encoding="utf-8")
+        result = extract_resume(resume_text)
+
+        print(json.dumps(result, indent=4))
+
+    except Exception as error:
+        print(f"Error reading resume: {error}")
+
+
+if __name__ == "__main__":
+    main()
